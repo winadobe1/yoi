@@ -1,46 +1,72 @@
 #EXTM3U
-# UPDATED: 2026-12-26 14:17 WIB
+# UPDATED: 2026-12-26 21:14 WIB
 
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/33676/image/dark" group-title="Cricket", [LIVE][26/12/2026 06:30 WIB] Australia vs New Zealand (WILLOW - AQ)
+#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/18699/image/dark" group-title="Cricket", [LIVE][26/12/2026 15:00 WIB] South Africa vs England (WILLOW - AQ)
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=cb4dc7e6ecdbc8f0fdc2bcddd7ce39b2:29cbcb4fb22954deeda3b322f61b18ee
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z4p1lrfpcw/out/v1/656b3f4961274ec9b40c16453c256f8c/cenc.mpd
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/33676/image/dark" group-title="Cricket", [LIVE][26/12/2026 06:30 WIB] Australia vs New Zealand (TNT SPORTS - AQ)
+#KODIPROP:inputstream.adaptive.license_key=8570f90006244c0f8f617324c1b4a70d:d9e8b280e34dc13ed574a7d64c4dc531
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4661twuxkd/out/v1/de5ff57ba6704b69a4da5335b3d8c8ad/cenc.mpd
+#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/18699/image/dark" group-title="Cricket", [LIVE][26/12/2026 15:00 WIB] South Africa vs England (WILLOW - ALT)
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8570f90006244c0f8f617324c1b4a70d:d9e8b280e34dc13ed574a7d64c4dc531
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/4661twuxkd/out/v1/de5ff57ba6704b69a4da5335b3d8c8ad/cenc.mpd
+#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/18699/image/dark" group-title="Cricket", [LIVE][26/12/2026 15:00 WIB] South Africa vs England (FANCODE - AQ)
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/18699/image/dark" group-title="Cricket", [LIVE][26/12/2026 15:00 WIB] South Africa vs England (SKY CRICKET - AQ)
+https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https|user-agent=Mozilla
+#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/18699/image/dark" group-title="Cricket", [LIVE][26/12/2026 15:00 WIB] South Africa vs England (TAPMAD - AQ)
+https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
+#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/18699/image/dark" group-title="Cricket", [LIVE][26/12/2026 15:00 WIB] South Africa vs England (LOW SERVER )
+http://193.47.62.41/hls/FRFRFRa.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10" group-title="Cricket", [LIVE][26/12/2026 19:00 WIB] D3 T20 vs D3 T20 (T SPORTS - AQ)
+http://103.209.196.22:84/feed1001/index.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10" group-title="Cricket", [LIVE][26/12/2026 19:00 WIB] D3 T20 vs D3 T20 (T SPORTS HD)
+https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
+#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football", [LIVE][26/12/2026 19:30 WIB] Aston Villa vs Leeds United (FUBO SPORTS - AQ)
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1/e9584c6de0d145a9ac1b36ddf7795081/cenc.mpd
+#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football", [LIVE][26/12/2026 19:30 WIB] Aston Villa vs Leeds United (TNT SPORTS - AQ)
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/33676/image/dark" group-title="Cricket", [LIVE][26/12/2026 06:30 WIB] Australia vs New Zealand (FANCODE - AQ)
+#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football", [LIVE][26/12/2026 19:30 WIB] Aston Villa vs Leeds United (SKY SPORT PL - AQ)
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/33676/image/dark" group-title="Cricket", [LIVE][26/12/2026 06:30 WIB] Australia vs New Zealand (WILLOW - ALT)
+#KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football", [LIVE][26/12/2026 19:30 WIB] Aston Villa vs Leeds United (USA NETWORK HD )
+https://chatgpt.hereisman.net/playlist/63419/load-playlist-multi?|Referer=https://gooz.aapmains.net
+#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football", [LIVE][26/12/2026 19:30 WIB] Aston Villa vs Leeds United (HD SERVER )
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558694_gqzm.m3u8?auth_key=1798290453-0-0-9a73199625610272f39809d4602d39c0&token=f3d2f96b0f671903&device=4&platform=rrty
+#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football", [LIVE][26/12/2026 19:30 WIB] Aston Villa vs Leeds United (LOW SERVER )
+http://193.47.62.44/hls/N333.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
+#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Football", [LIVE][26/12/2026 19:30 WIB] Bolton Wanderers vs Burnley (PARAMOUNT+ - AQ)
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=cb4dc7e6ecdbc8f0fdc2bcddd7ce39b2:29cbcb4fb22954deeda3b322f61b18ee
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/z4p1lrfpcw/out/v1/656b3f4961274ec9b40c16453c256f8c/cenc.mpd
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/33676/image/dark" group-title="Cricket", [LIVE][26/12/2026 06:30 WIB] Australia vs New Zealand (TEN SPORTS HD)
-https://live.msnetworks.net/ten-sports/master.m3u8
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/33676/image/dark" group-title="Cricket", [LIVE][26/12/2026 06:30 WIB] Australia vs New Zealand (PTV SPORTS HD)
-https://live.msnetworks.net/ptv-sports/master.m3u8
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/33676/image/dark" group-title="Cricket", [LIVE][26/12/2026 06:30 WIB] Australia vs New Zealand (LOW SERVER )
-http://193.47.62.41/hls/FRFRFRa.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10" group-title="Cricket", [LIVE][26/12/2026 13:30 WIB] D3 T20 vs D3 T20 (T SPORTS - AQ)
-http://103.209.196.22:84/feed1001/index.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10" group-title="Cricket", [LIVE][26/12/2026 13:30 WIB] D3 T20 vs D3 T20 (T SPORTS HD)
-https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Cricket", [LIVE][26/12/2026 14:05 WIB] Sydney Sixers vs Brisbane Heat (WILLOW - AQ)
+#KODIPROP:inputstream.adaptive.license_key=957c5dc5a71853cefbebc36c066c4acb:37ba19f7329c1f8a870b62f582eb1148
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bzagxy80be/out/v1/eb6c7ad097144b529152576ff7077457/cenc.mpd
+#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Football", [LIVE][26/12/2026 19:30 WIB] Bolton Wanderers vs Burnley (HD SERVER )
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4563769_gqzm.m3u8?auth_key=1798290575-0-0-df5dabc02faa6ebf7f9e1c6eae793b4c&token=b75c81dc6a6dfd4b&device=4&platform=rrty
+#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Football", [LIVE][26/12/2026 19:30 WIB] Bolton Wanderers vs Burnley (LOW SERVER )
+http://193.47.62.41/hls/F111AAAAQQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
+#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Football", [LIVE][26/12/2026 19:30 WIB] Sheffield United vs Middlesbrough (PARAMOUNT+ - AQ)
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=be9191d8038f8ef950d321b2e66b8ff4:50b3249bc78bf3e3e12cad256dd32a39
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cy7rslmbf4/out/v1/2bc64788c50048ce9e139f91ec5b2282/cenc.mpd
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Cricket", [LIVE][26/12/2026 14:05 WIB] Sydney Sixers vs Brisbane Heat (WILLOW - ALT)
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=be9191d8038f8ef950d321b2e66b8ff4:50b3249bc78bf3e3e12cad256dd32a39
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/cy7rslmbf4/out/v1/2bc64788c50048ce9e139f91ec5b2282/cenc.mpd
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Cricket", [LIVE][26/12/2026 14:05 WIB] Sydney Sixers vs Brisbane Heat (TEN SPORTS HD)
-https://live.msnetworks.net/ten-sports/master.m3u8
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Cricket", [LIVE][26/12/2026 14:05 WIB] Sydney Sixers vs Brisbane Heat (PTV SPORTS HD)
-https://live.msnetworks.net/ptv-sports/master.m3u8
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Cricket", [LIVE][26/12/2026 14:05 WIB] Sydney Sixers vs Brisbane Heat (TAPMAD - AQ)
-https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
+#KODIPROP:inputstream.adaptive.license_key=7f6d4db792993d25518c8ef82acf786d:a1a94c12f958edad94fe7025e707ccc9
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/j3q9ojemm5/out/v1/f9e4e9a5bdb0421a92c4b6d0fa179ceb/cenc.mpd
+#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Football", [LIVE][26/12/2026 19:30 WIB] Sheffield United vs Middlesbrough (HD SERVER )
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4563775_gqzm.m3u8?auth_key=1798290575-0-0-6f4e55f69d98ea5e3c159cd6a023d011&token=cd07524bfdaff938&device=4&platform=rrty
+#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Football", [LIVE][26/12/2026 19:30 WIB] Sheffield United vs Middlesbrough (LOW SERVER )
+http://193.47.62.41/hls/F111AAAAQQQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/WWE_Logo.svg/2243px-WWE_Logo.svg.png" group-title="Boxing", [UPCOMING][02/01/2027 07:00 WIB] SmackDown vs SmackDown (CRICFy LIVE)
+https://chatgpt.hereisman.net/playlist/58881/load-playlist-multi?|Referer=https://gooz.aapmains.net/
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/WWE_Logo.svg/2243px-WWE_Logo.svg.png" group-title="Boxing", [UPCOMING][02/01/2027 07:00 WIB] SmackDown vs SmackDown (WWE LIVE - AQ)
+https://navidrome.fromthyheart.site/dailymotion/live/playlist/4.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/WWE_Logo.svg/2243px-WWE_Logo.svg.png" group-title="Boxing", [UPCOMING][02/01/2027 07:00 WIB] SmackDown vs SmackDown (CRICFy WWE)
+https://jellyfin.fromthyheart.site/dailymotion/live/playlist/1.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/WWE_Logo.svg/2243px-WWE_Logo.svg.png" group-title="Boxing", [UPCOMING][02/01/2027 07:00 WIB] SmackDown vs SmackDown (SD SERVER)
+https://26hrwgorfcmh.windows-devs.top/AccessLog2/83_FHD/apache.m3u8?|Referer=https://26hrwgorfcmh.windows-devs.top/
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/WWE_Logo.svg/2243px-WWE_Logo.svg.png" group-title="Boxing", [UPCOMING][02/01/2027 07:00 WIB] SmackDown vs SmackDown (HD SERVER)
+https://26hrwgorfcmh.windows-devs.top/AccessLog2/108085_HD/apache.m3u8?|referer=https://26hrwgorfcmh.windows-devs.top/
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/WWE_Logo.svg/2243px-WWE_Logo.svg.png" group-title="Boxing", [UPCOMING][29/12/2026 07:00 WIB] WWE RAW vs WWE RAW (CRICFy LIVE)
 https://chatgpt.hereisman.net/playlist/58315/load-playlist?|Referer=https://gooz.aapmains.net
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/WWE_Logo.svg/2243px-WWE_Logo.svg.png" group-title="Boxing", [UPCOMING][29/12/2026 07:00 WIB] WWE RAW vs WWE RAW (HD SERVER)
@@ -75,6 +101,28 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ccupb3gevq/out/v1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=a49085f8da5e65af1efff0edac830b1f:4659bc58a85c062e3fe0c039a446fe47
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/9v8cttmhcw/out/v1/df4c5196e3d74e7d8f484fc25d9034f1/cenc.mpd
+#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/33676/image/dark" group-title="Cricket", [UPCOMING][27/12/2026 06:00 WIB] Australia vs New Zealand (WILLOW - AQ)
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=cb4dc7e6ecdbc8f0fdc2bcddd7ce39b2:29cbcb4fb22954deeda3b322f61b18ee
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z4p1lrfpcw/out/v1/656b3f4961274ec9b40c16453c256f8c/cenc.mpd
+#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/33676/image/dark" group-title="Cricket", [UPCOMING][27/12/2026 06:00 WIB] Australia vs New Zealand (TNT SPORTS - AQ)
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/33676/image/dark" group-title="Cricket", [UPCOMING][27/12/2026 06:00 WIB] Australia vs New Zealand (FANCODE - AQ)
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0
+#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/33676/image/dark" group-title="Cricket", [UPCOMING][27/12/2026 06:00 WIB] Australia vs New Zealand (WILLOW - ALT)
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=cb4dc7e6ecdbc8f0fdc2bcddd7ce39b2:29cbcb4fb22954deeda3b322f61b18ee
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/z4p1lrfpcw/out/v1/656b3f4961274ec9b40c16453c256f8c/cenc.mpd
+#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/33676/image/dark" group-title="Cricket", [UPCOMING][27/12/2026 06:00 WIB] Australia vs New Zealand (TEN SPORTS HD)
+https://live.msnetworks.net/ten-sports/master.m3u8
+#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/33676/image/dark" group-title="Cricket", [UPCOMING][27/12/2026 06:00 WIB] Australia vs New Zealand (PTV SPORTS HD)
+https://live.msnetworks.net/ptv-sports/master.m3u8
+#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/33676/image/dark" group-title="Cricket", [UPCOMING][27/12/2026 06:00 WIB] Australia vs New Zealand (LOW SERVER )
+http://193.47.62.41/hls/FRFRFRa.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
 #EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/18794/image/dark" group-title="Cricket", [UPCOMING][26/12/2026 23:00 WIB] South Africa Women vs India Women (WILLOW - AQ)
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=f233d44ee943b25a9762aa3c9b8c6192:db5295b6349bfb687cf2e56bc6859a7a
@@ -119,28 +167,6 @@ https://livetv.hotstar.com/mp2/gec-india-1540068280/e8c0ed405e544793a1f827c47783
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=eb2f9710abf44bb1bcf51400ccc00000:5f29f372823346e78934431f2a924065
 https://livetv.hotstar.com/mp1/gec-india-1540068322/6409ab04235d4a0886656913f360c0a7/index.mpd?|cookie=hdntl=exp=1797997984~acl=%2f*~id=530c73733055ef48214fa17355bb07d3~data=hdntl~hmac=b31aa71f54230ea8350183f04e055bbf87bc4def86e97fdb30bfe1d60129d33f&referer=https://www.hotstar.com/&origin=https://www.hotstar.com
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/18699/image/dark" group-title="Cricket", [UPCOMING][26/12/2026 15:00 WIB] South Africa vs England (WILLOW - AQ)
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=589475545783934873ac85d5c8ab1ffe:f68703356c721c9217ca38783fe6cb15
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yji8r9sfp5/out/v1/05d6caac07ed4883ae33402c98207f66/cenc.mpd
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/18699/image/dark" group-title="Cricket", [UPCOMING][26/12/2026 15:00 WIB] South Africa vs England (WILLOW - ALT)
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=589475545783934873ac85d5c8ab1ffe:f68703356c721c9217ca38783fe6cb15
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/yji8r9sfp5/out/v1/05d6caac07ed4883ae33402c98207f66/cenc.mpd
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/18699/image/dark" group-title="Cricket", [UPCOMING][26/12/2026 15:00 WIB] South Africa vs England (FANCODE - AQ)
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/18699/image/dark" group-title="Cricket", [UPCOMING][26/12/2026 15:00 WIB] South Africa vs England (SKY CRICKET - AQ)
-https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https|user-agent=Mozilla
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/18699/image/dark" group-title="Cricket", [UPCOMING][26/12/2026 15:00 WIB] South Africa vs England (EUROSPORT HD)
-https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/18699/image/dark" group-title="Cricket", [UPCOMING][26/12/2026 15:00 WIB] South Africa vs England (TAPMAD - AQ)
-https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/18699/image/dark" group-title="Cricket", [UPCOMING][26/12/2026 15:00 WIB] South Africa vs England (LOW SERVER )
-http://193.47.62.44/hls/KKKKA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football", [UPCOMING][26/12/2026 19:30 WIB] Aston Villa vs Leeds United (CRICFy LIVE)
-https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
 #EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football", [UPCOMING][26/12/2026 22:00 WIB] Everton vs Sunderland (CRICFy LIVE)
 https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
 #EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football", [UPCOMING][26/12/2026 22:00 WIB] Fulham vs Brighton & Hove Albion (CRICFy LIVE)
@@ -158,10 +184,6 @@ https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tear
 #EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football", [UPCOMING][27/12/2026 23:30 WIB] Manchester United vs Nottingham Forest (CRICFy LIVE)
 https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
 #EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football", [UPCOMING][28/12/2026 02:00 WIB] Crystal Palace vs Arsenal (CRICFy LIVE)
-https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Football", [UPCOMING][26/12/2026 19:30 WIB] Bolton Wanderers vs Burnley (CRICFy LIVE)
-https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Football", [UPCOMING][26/12/2026 19:30 WIB] Sheffield United vs Middlesbrough (CRICFy LIVE)
 https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
 #EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Football", [UPCOMING][26/12/2026 22:00 WIB] Blackburn Rovers vs Birmingham City (CRICFy LIVE)
 https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
@@ -189,7 +211,9 @@ https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tear
 ok
 #EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Cricket", [UPCOMING][27/12/2026 15:15 WIB] Sydney Thunder vs Melbourne Renegades (CRICFy LIVE)
 https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Cricket", [UPCOMING][26/12/2026 17:15 WIB] Perth Scorchers vs Melbourne Stars (CRICFy LIVE)
+#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="American football", [UPCOMING][27/12/2026 04:30 WIB] Indianapolis Colts vs Cincinnati Bengals (CRICFy LIVE)
+https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
+#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="American football", [UPCOMING][27/12/2026 08:00 WIB] Minnesota Vikings vs Washington Commanders (CRICFy LIVE)
 https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
 #EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjqApl_EnWGZbS_9Mdee7V9v7Q_xyVBankZg32YNQxAEKLT1KWGz7f9AZzS-1ZDMKxt6etxxBc5IflQQ5qfUJOIpRHw47kxDKa1-_ntu2BnuFP__9gw5dQ7fB29s68MebvY8LB3ZGZBsXQLZ97iyZtGlBh8JPSlRFuRPyYKRHLMghBhAFNiZomwAxVJFT6p/s320/TNT_SPORTS_LOGO_ICON_JPG_PNG.png" group-title="Sports", [SPORT] tntsports1 | TNT 1 - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
