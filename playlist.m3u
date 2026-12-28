@@ -1,88 +1,32 @@
 #EXTM3U
-# UPDATED: 2026-12-28 03:40 WIB
+# UPDATED: 2026-12-28 07:17 WIB
 
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football", [LIVE][28/12/2026 02:00 WIB] Crystal Palace vs Arsenal (FUBO SPORTS - AQ)
+#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/33676/image/dark" group-title="Cricket", [LIVE][28/12/2026 06:00 WIB] Australia vs New Zealand (WILLOW - AQ)
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4zomejgnew/out/v1/aaaab12c95924d80a77f87f7c745782a/cenc.mpd
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football", [LIVE][28/12/2026 02:00 WIB] Crystal Palace vs Arsenal (NBC SPORTS - AQ)
+#KODIPROP:inputstream.adaptive.license_key=ec3b4c1c5d271f5b34b6aa1eb5b9b806:97c8025f004c6d79d6c7c8599be34e0f
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dzshihzprz/out/v1/c399b301da674d598194732b8d381442/cenc.mpd
+#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/33676/image/dark" group-title="Cricket", [LIVE][28/12/2026 06:00 WIB] Australia vs New Zealand (TNT SPORTS - AQ)
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=36a385124dcdfb2f0969935065e03afa:ccecd65514dff22eae493b975ccf9a9e
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1/c14185a397544650b9761d43ad2e8e91/cenc.mpd
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football", [LIVE][28/12/2026 02:00 WIB] Crystal Palace vs Arsenal (FUBO SPORTS - ALT)
+#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/33676/image/dark" group-title="Cricket", [LIVE][28/12/2026 06:00 WIB] Australia vs New Zealand (FANCODE - AQ)
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
-https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football", [LIVE][28/12/2026 02:00 WIB] Crystal Palace vs Arsenal (SKY SPORT PL - AQ)
+#KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0
+#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/33676/image/dark" group-title="Cricket", [LIVE][28/12/2026 06:00 WIB] Australia vs New Zealand (WILLOW - ALT)
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football", [LIVE][28/12/2026 02:00 WIB] Crystal Palace vs Arsenal (SKY SPORTS EPL)
-https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme=|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football", [LIVE][28/12/2026 02:00 WIB] Crystal Palace vs Arsenal (CRICFy LIVE )
-https://chatgpt.hereisman.net/playlist/63493/load-playlist-multi?|Referer=https://gooz.aapmains.net
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football", [LIVE][28/12/2026 02:00 WIB] Crystal Palace vs Arsenal (HD SERVER )
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558701_gqzm.m3u8?auth_key=1798399469-0-0-3c29a8d0521b36dba459568dff50463a&token=c705cb83f7195bc0&device=4&platform=rrty
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football", [LIVE][28/12/2026 02:00 WIB] Crystal Palace vs Arsenal (LOW SERVER )
-http://193.47.62.55/hls/PPPPCA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="American football", [LIVE][28/12/2026 01:00 WIB] Atlanta Falcons vs Tampa Bay Buccaneers (NFL GAMEPASS - AQ)
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=14f766d6f48e6b84794833d41823e802:908488182e6281b7c65b8e4ef855a87a
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dqrexwdnws/out/v1/f5a53bb7bfc64f86b9c6905d9822fb6d/cenc.mpd
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="American football", [LIVE][28/12/2026 01:00 WIB] Atlanta Falcons vs Tampa Bay Buccaneers (CRICFy LIVE)
-https://chatgpt.hereisman.net/playlist/63473/load-playlist?|Referer=https://gooz.aapmains.net 
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="American football", [LIVE][28/12/2026 01:00 WIB] Atlanta Falcons vs Tampa Bay Buccaneers (CRICFy NBA )
-https://chatgpt.hereisman.net/playlist/63474/load-playlist?|Referer=https://gooz.aapmains.net 
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="American football", [LIVE][28/12/2026 01:00 WIB] Baltimore Ravens vs Cleveland Browns (NFL GAMEPASS - AQ)
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=798700a18af95d60b6666837e9626ac3:12c95ba927aba800551b078917fbf4ec
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/thk1uysp9g/out/v1/64a3b64ebbf74023b21bec502b736bac/cenc.mpd
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="American football", [LIVE][28/12/2026 01:00 WIB] Baltimore Ravens vs Cleveland Browns (TSN SPORTS - AQ)
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="American football", [LIVE][28/12/2026 01:00 WIB] Baltimore Ravens vs Cleveland Browns (CRICFy LIVE)
-https://chatgpt.hereisman.net/playlist/63475/load-playlist?|Referer=https://gooz.aapmains.net 
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="American football", [LIVE][28/12/2026 01:00 WIB] Baltimore Ravens vs Cleveland Browns (CRICFy NBA )
-https://chatgpt.hereisman.net/playlist/63476/load-playlist?|Referer=https://gooz.aapmains.net 
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="American football", [LIVE][28/12/2026 01:00 WIB] Miami Dolphins vs Los Angeles Chargers (NFL GAMEPASS - AQ)
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f39f326349332c7dac504d7fb43cf9aa:b11d359b3f1158e3d4037df7acaffca2
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/k5eutgnvnf/out/v1/14460498fbfa4d3096ae4ad2730c5f39/cenc.mpd
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="American football", [LIVE][28/12/2026 01:00 WIB] Miami Dolphins vs Los Angeles Chargers (CRICFy LIVE)
-https://chatgpt.hereisman.net/playlist/63477/load-playlist?|Referer=https://gooz.aapmains.net
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="American football", [LIVE][28/12/2026 01:00 WIB] Miami Dolphins vs Los Angeles Chargers (CRICFy NBA )
-https://chatgpt.hereisman.net/playlist/63478/load-playlist?|Referer=https://gooz.aapmains.net 
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="American football", [LIVE][28/12/2026 01:00 WIB] New Orleans Saints vs Arizona Cardinals (NFL GAMEPASS - AQ)
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=e29df6f6cc012166e2dd66991a85d22d:846c35aeb8baa55def83cb5da8a16c9b
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zfkjv9vzgn/out/v1/68c9f5e2171c4b5a9d04200ce2eba02b/cenc.mpd
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="American football", [LIVE][28/12/2026 01:00 WIB] New Orleans Saints vs Arizona Cardinals (CRICFy LIVE)
-https://chatgpt.hereisman.net/playlist/63482/load-playlist?|Referer=https://gooz.aapmains.net 
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="American football", [LIVE][28/12/2026 01:00 WIB] New Orleans Saints vs Arizona Cardinals (CRICFy NBA )
-https://chatgpt.hereisman.net/playlist/63484/load-playlist?|Referer=https://gooz.aapmains.net 
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="American football", [LIVE][28/12/2026 01:00 WIB] New York Jets vs New England Patriots (NFL GAMEPASS - AQ)
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=3d8187b5fe7f1a864c94c7eb05c3cb1c:90232bf60ac487361e0ac66dc0361728
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/k6vkvkrlcj/out/v1/874b37b03c734d2ab674f14d9d613cbd/cenc.mpd
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="American football", [LIVE][28/12/2026 01:00 WIB] New York Jets vs New England Patriots (CRICFy LIVE)
-https://chatgpt.hereisman.net/playlist/63479/load-playlist?|Referer=https://gooz.aapmains.net 
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="American football", [LIVE][28/12/2026 01:00 WIB] New York Jets vs New England Patriots (CRICFy NBA )
-https://chatgpt.hereisman.net/playlist/63480/load-playlist?|Referer=https://gooz.aapmains.net 
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="American football", [LIVE][28/12/2026 01:00 WIB] New York Jets vs New England Patriots (HD SERVER )
-https://chatgpt.hereisman.net/playlist/63488/load-playlist?|Referer=https://gooz.aapmains.net
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="American football", [LIVE][28/12/2026 01:00 WIB] Pittsburgh Steelers vs Carolina Panthers (NFL GAMEPASS - AQ)
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=e5513bbf04f3e60e8a18cc340bd491d4:d7e057394dcbca1ed48b6727e4c1defb
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/khutjhakmg/out/v1/3d7c1bbb7fb545848b961b3ca9f0e876/cenc.mpd
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="American football", [LIVE][28/12/2026 01:00 WIB] Pittsburgh Steelers vs Carolina Panthers (NOVA SPORTS - AQ)
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
-https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="American football", [LIVE][28/12/2026 01:00 WIB] Pittsburgh Steelers vs Carolina Panthers (CRICFy LIVE)
-https://chatgpt.hereisman.net/playlist/63471/load-playlist?|Referer=https://gooz.aapmains.net 
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="American football", [LIVE][28/12/2026 01:00 WIB] Pittsburgh Steelers vs Carolina Panthers (CRICFy NBA )
-https://chatgpt.hereisman.net/playlist/63472/load-playlist?|Referer=https://gooz.aapmains.net 
+#KODIPROP:inputstream.adaptive.license_key=ec3b4c1c5d271f5b34b6aa1eb5b9b806:97c8025f004c6d79d6c7c8599be34e0f
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dzshihzprz/out/v1/c399b301da674d598194732b8d381442/cenc.mpd
+#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/33676/image/dark" group-title="Cricket", [LIVE][28/12/2026 06:00 WIB] Australia vs New Zealand (TEN SPORTS HD)
+https://live.msnetworks.net/ten-sports/master.m3u8
+#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/33676/image/dark" group-title="Cricket", [LIVE][28/12/2026 06:00 WIB] Australia vs New Zealand (PTV SPORTS HD)
+https://live.msnetworks.net/ptv-sports/master.m3u8
+#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/33676/image/dark" group-title="Cricket", [LIVE][28/12/2026 06:00 WIB] Australia vs New Zealand (LOW SERVER )
+http://193.47.62.41/hls/FRFRFRa.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
+#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="American football", [LIVE][28/12/2026 04:25 WIB] Kansas City Chiefs vs San Francisco 49ers (CRICFy LIVE)
+https://chatgpt.hereisman.net/playlist/63499/load-playlist?|Referer=https://gooz.aapmains.net 
+#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="American football", [LIVE][28/12/2026 04:25 WIB] Kansas City Chiefs vs San Francisco 49ers (HD SERVER )
+https://chatgpt.hereisman.net/playlist/63500/load-playlist?|Referer=https://gooz.aapmains.net 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/WWE_Logo.svg/2243px-WWE_Logo.svg.png" group-title="Boxing", [UPCOMING][02/01/2027 07:00 WIB] SmackDown vs SmackDown (CRICFy LIVE)
 https://chatgpt.hereisman.net/playlist/58881/load-playlist-multi?|Referer=https://gooz.aapmains.net/
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/WWE_Logo.svg/2243px-WWE_Logo.svg.png" group-title="Boxing", [UPCOMING][02/01/2027 07:00 WIB] SmackDown vs SmackDown (WWE LIVE - AQ)
@@ -127,28 +71,6 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ccupb3gevq/out/v1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=a49085f8da5e65af1efff0edac830b1f:4659bc58a85c062e3fe0c039a446fe47
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/9v8cttmhcw/out/v1/df4c5196e3d74e7d8f484fc25d9034f1/cenc.mpd
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/33676/image/dark" group-title="Cricket", [UPCOMING][28/12/2026 06:00 WIB] Australia vs New Zealand (WILLOW - AQ)
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ec3b4c1c5d271f5b34b6aa1eb5b9b806:97c8025f004c6d79d6c7c8599be34e0f
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dzshihzprz/out/v1/c399b301da674d598194732b8d381442/cenc.mpd
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/33676/image/dark" group-title="Cricket", [UPCOMING][28/12/2026 06:00 WIB] Australia vs New Zealand (TNT SPORTS - AQ)
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/33676/image/dark" group-title="Cricket", [UPCOMING][28/12/2026 06:00 WIB] Australia vs New Zealand (FANCODE - AQ)
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/33676/image/dark" group-title="Cricket", [UPCOMING][28/12/2026 06:00 WIB] Australia vs New Zealand (WILLOW - ALT)
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ec3b4c1c5d271f5b34b6aa1eb5b9b806:97c8025f004c6d79d6c7c8599be34e0f
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dzshihzprz/out/v1/c399b301da674d598194732b8d381442/cenc.mpd
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/33676/image/dark" group-title="Cricket", [UPCOMING][28/12/2026 06:00 WIB] Australia vs New Zealand (TEN SPORTS HD)
-https://live.msnetworks.net/ten-sports/master.m3u8
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/33676/image/dark" group-title="Cricket", [UPCOMING][28/12/2026 06:00 WIB] Australia vs New Zealand (PTV SPORTS HD)
-https://live.msnetworks.net/ptv-sports/master.m3u8
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/33676/image/dark" group-title="Cricket", [UPCOMING][28/12/2026 06:00 WIB] Australia vs New Zealand (LOW SERVER )
-http://193.47.62.41/hls/FRFRFRa.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
 #EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/18794/image/dark" group-title="Cricket", [UPCOMING][29/12/2026 23:00 WIB] South Africa Women vs India Women (WILLOW - AQ)
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=6aae9035faf4700825502bfc62710e91:6a4bc098e43a930dee0dd1cd71fcb630
@@ -187,16 +109,6 @@ https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
 https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8v9DzWnt_4eLa0hvd_okx9dUt-JUw333fuLLptfhvtw&s=10" group-title="Cricket", [UPCOMING][07/01/2027 22:30 WIB] APL vs APL ()
 ok
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="American football", [UPCOMING][28/12/2026 04:05 WIB] Las Vegas Raiders vs Tennessee Titans (TSN SPORTS - AQ)
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="American football", [UPCOMING][28/12/2026 04:05 WIB] Las Vegas Raiders vs Tennessee Titans (CRICFy LIVE )
-https://chatgpt.hereisman.net/playlist/63501/load-playlist?|Referer=https://gooz.aapmains.net
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="American football", [UPCOMING][28/12/2026 04:25 WIB] Kansas City Chiefs vs San Francisco 49ers (CRICFy LIVE)
-https://chatgpt.hereisman.net/playlist/63499/load-playlist?|Referer=https://gooz.aapmains.net 
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="American football", [UPCOMING][28/12/2026 04:25 WIB] Kansas City Chiefs vs San Francisco 49ers (HD SERVER )
-https://chatgpt.hereisman.net/playlist/63500/load-playlist?|Referer=https://gooz.aapmains.net 
 #EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="American football", [UPCOMING][28/12/2026 08:20 WIB] Dallas Cowboys vs Jacksonville Jaguars (TSN SPORTS - AQ)
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
