@@ -1,28 +1,6 @@
 #EXTM3U
-# UPDATED: 2027-01-02 00:23 WIB
+# UPDATED: 2027-01-02 05:55 WIB
 
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/955/image/dark" group-title="Football", [LIVE][01/01/2027 23:30 WIB] Al-Nassr vs Al-Hilal (DAZN SPORTS - AQ)
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=e7975ba65e4793daf36adf7352eef83a:388d523c8278deb83553fc97ee38265c
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rzuhtntmdc/out/v1/27703b768d1b412e8cf056bf215682dd/cenc.mpd
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/955/image/dark" group-title="Football", [LIVE][01/01/2027 23:30 WIB] Al-Nassr vs Al-Hilal (FOX SPORTS - AQ)
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/955/image/dark" group-title="Football", [LIVE][01/01/2027 23:30 WIB] Al-Nassr vs Al-Hilal (FOX DEPORTES - AQ)
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/955/image/dark" group-title="Football", [LIVE][01/01/2027 23:30 WIB] Al-Nassr vs Al-Hilal (SportDigital FussBall)
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/955/image/dark" group-title="Football", [LIVE][01/01/2027 23:30 WIB] Al-Nassr vs Al-Hilal (CRICFy LIVE )
-https://chatgpt.hereisman.net/playlist/63818/load-playlist-multi?|Referer=https://gooz.aapmains.net 
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/955/image/dark" group-title="Football", [LIVE][01/01/2027 23:30 WIB] Al-Nassr vs Al-Hilal (HD SERVER )
-https://rrty-sound.hunbiad.cn/rrty/sd-1-4599690_gqzm.m3u8?auth_key=1798823419-0-0-4a91e5ed0b0169ed2191bf72226c709b&token=cbe89daa8d057bad&device=4&platform=rrty
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/955/image/dark" group-title="Football", [LIVE][01/01/2027 23:30 WIB] Al-Nassr vs Al-Hilal (LOW SERVER )
-http://193.47.62.55/hls/BSSSAAAAAQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/WWE_Logo.svg/2243px-WWE_Logo.svg.png" group-title="Boxing", [UPCOMING][02/01/2027 07:00 WIB] SmackDown vs SmackDown (CRICFy LIVE)
 https://chatgpt.hereisman.net/playlist/58881/load-playlist-multi?|Referer=https://gooz.aapmains.net/
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/WWE_Logo.svg/2243px-WWE_Logo.svg.png" group-title="Boxing", [UPCOMING][02/01/2027 07:00 WIB] SmackDown vs SmackDown (WWE LIVE - AQ)
@@ -107,28 +85,16 @@ https://live.msnetworks.net/a-sports/master.m3u8
 https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
 #EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/18699/image/dark" group-title="Cricket", [UPCOMING][03/01/2027 15:30 WIB] South Africa vs England (LOW SERVER )
 http://193.47.62.44/hls/55666.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10" group-title="Cricket", [UPCOMING][03/01/2027 13:30 WIB] D3 T20 vs D3 T20 (T SPORTS - AQ)
+http://103.209.196.22:84/feed1001/index.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10" group-title="Cricket", [UPCOMING][03/01/2027 13:30 WIB] D3 T20 vs D3 T20 (T SPORTS HD)
+http://103.209.196.22:84/feed1001/index.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10" group-title="Cricket", [UPCOMING][03/01/2027 13:30 WIB] D3 T20 vs D3 T20 (T SPORTS - LQ)
+https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8v9DzWnt_4eLa0hvd_okx9dUt-JUw333fuLLptfhvtw&s=10" group-title="Cricket", [UPCOMING][07/01/2027 22:30 WIB] APL vs APL ()
 ok
 #EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/11190/image/dark" group-title="Cricket", [UPCOMING][03/01/2027 15:30 WIB] India vs Zimbabwe (CRICFy LIVE)
 https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Football", [UPCOMING][02/01/2027 00:30 WIB] Burnley vs Sheffield United (PARAMOUNT+ - AQ)
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=8676cffdf0752fe572c5adb320ee476e:547c5d4d16df8225c1a7d09930ab3e20
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f6db8pyvew/out/v1/80e3d72d6f5c4c72bcb4b494500ac2cb/cenc.mpd
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Football", [UPCOMING][02/01/2027 00:30 WIB] Burnley vs Sheffield United (beIN ENGLISH - AQ)
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Football", [UPCOMING][02/01/2027 00:30 WIB] Burnley vs Sheffield United (CBS SPORTS - AQ)
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd|Origin=https://amazon.com&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Football", [UPCOMING][02/01/2027 00:30 WIB] Burnley vs Sheffield United (HD SERVER )
-https://rrty-sound.hunbiad.cn/rrty/sd-1-4563794_gqzm.m3u8?auth_key=1798825794-0-0-92bfa38e674aa211be07a150c949dd1f&token=141e7fd8fdd3659f&device=4&platform=rrty
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Football", [UPCOMING][02/01/2027 00:30 WIB] Burnley vs Sheffield United (LOW SERVER )
-http://193.47.62.59/hls/IBBBAAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
-#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football", [UPCOMING][02/01/2027 03:00 WIB] Leeds United vs Everton (SKY SPORTS EPL )
-https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme=|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
 #EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football", [UPCOMING][02/01/2027 19:30 WIB] Brighton & Hove Albion vs Manchester United (CRICFy LIVE)
 https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
 #EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football", [UPCOMING][02/01/2027 22:00 WIB] Arsenal vs Ipswich Town (CRICFy LIVE)
